@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 KEY = "2fauth"
-APP_ID = "2fauth-fe2131art"
+APP_ID = "twofauth-fe2131art"
 VERSION = "9.1.0"
 HOST_PORT = 18159
 HELP_URL = "https://github.com/Bubka/2FAuth"

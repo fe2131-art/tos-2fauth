@@ -34,9 +34,9 @@ internet. The first download is about 43 MB.
 ## Package contents
 
 The submitted package
-(`2fauth-fe2131art.tar.gz`, one per architecture)
+(`twofauth-fe2131art.tar.gz`, one per architecture)
 contains `config.ini`, `docker-compose.yml`,
-`2fauth-fe2131art.lang` and `2fauth-fe2131art.svg`.
+`twofauth-fe2131art.lang` and `twofauth-fe2131art.svg`.
 Run `python3 build_packages.py` to rebuild both
 packages deterministically; the resulting sha256
 values match the submitted release assets.
