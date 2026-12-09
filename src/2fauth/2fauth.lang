@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the 2FAuth TOS 7 Docker application.
+# File name MUST be: 2fauth.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth 是 TerraMaster NAS 上的自托管双因素身份验证管理器：在单个容器中保存您的 2FA 账户并生成 TOTP、HOTP 和 Steam Guard 验证码。基于官方 2FAuth 容器镜像打包（AGPL-3.0）；账户数据库、存储文件和随机生成的加密密钥（.app_key，请妥善保管并备份）保存在 TOS 数据文件夹中。首次启动时打开应用并注册您的用户账户，然后可在设置中关闭公开注册。连接为明文 HTTP，而验证码保护着您的其他账户，因此请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 43 MB。"
+
+[zh-hk]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth 是 TerraMaster NAS 上的自託管雙因素身份驗證管理器：在單個容器中保存您的 2FA 帳戶並生成 TOTP、HOTP 和 Steam Guard 驗證碼。基於官方 2FAuth 容器映像打包（AGPL-3.0）；帳戶資料庫、儲存檔案和隨機生成的加密金鑰（.app_key，請妥善保管並備份）保存在 TOS 資料資料夾中。首次啟動時開啟應用程式並註冊您的使用者帳戶，然後可在設定中關閉公開註冊。連線為明文 HTTP，而驗證碼保護著您的其他帳戶，因此請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 43 MB。"
+
+[en-us]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth is a self-hosted two-factor authentication manager for your TerraMaster NAS: store your 2FA accounts and generate TOTP, HOTP and Steam Guard codes in a single container. Packaged from the official 2FAuth container image (AGPL-3.0); the account database, storage and a randomly generated encryption key (.app_key — keep it private and back it up) are stored in the TOS data folder. On first start, open the app and register your user account, then disable public registration in the settings if you wish. The connection is plain HTTP and the codes protect your other accounts, so use it only on a trusted LAN and never expose it to the internet. The first download is about 43 MB."
+
+[ko-kr]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth는 TerraMaster NAS용 셀프 호스팅 2단계 인증 관리자로, 단일 컨테이너에서 2FA 계정을 보관하고 TOTP, HOTP, Steam Guard 코드를 생성합니다. 공식 2FAuth 컨테이너 이미지(AGPL-3.0)로 패키징되었으며, 계정 데이터베이스·저장 파일·무작위 생성된 암호화 키(.app_key, 비공개로 유지하고 백업하십시오)는 TOS 데이터 폴더에 저장됩니다. 첫 시작 시 앱을 열어 사용자 계정을 등록한 뒤, 원하면 설정에서 공개 등록을 비활성화하십시오. 연결은 평문 HTTP이고 코드는 다른 계정을 보호하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 43 MB입니다."
+
+[ja-jp]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth は TerraMaster NAS 上で動作するセルフホスト型の二要素認証マネージャで、単一のコンテナで 2FA アカウントを保管し、TOTP・HOTP・Steam Guard のコードを生成します。公式 2FAuth コンテナイメージ（AGPL-3.0）でパッケージングされ、アカウントデータベース・ストレージファイル・ランダム生成された暗号化キー（.app_key、非公開に保ちバックアップしてください）は TOS データフォルダに保存されます。初回起動時にアプリを開いてユーザーアカウントを登録し、必要に応じて設定で公開登録を無効化してください。接続は平文 HTTP で、コードは他のアカウントを守るものなので、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 43 MB です。"
+
+[de-de]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth ist ein selbst gehosteter Manager für Zwei-Faktor-Authentifizierung auf Ihrem TerraMaster NAS: Speichern Sie Ihre 2FA-Konten und generieren Sie TOTP-, HOTP- und Steam-Guard-Codes in einem einzigen Container. Gepackt aus dem offiziellen 2FAuth-Container-Image (AGPL-3.0); Kontodatenbank, Speicherdateien und ein zufällig generierter Verschlüsselungsschlüssel (.app_key — privat halten und sichern) werden im TOS-Datenordner gespeichert. Öffnen Sie beim ersten Start die App, registrieren Sie Ihr Benutzerkonto und deaktivieren Sie danach bei Bedarf die öffentliche Registrierung in den Einstellungen. Die Verbindung ist unverschlüsseltes HTTP und die Codes schützen Ihre anderen Konten, daher nur im vertrauenswürdigen LAN verwenden und niemals dem Internet aussetzen. Der erste Download beträgt etwa 43 MB."
+
+[fr-fr]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth est un gestionnaire d'authentification à deux facteurs auto-hébergé pour votre NAS TerraMaster : stockez vos comptes 2FA et générez des codes TOTP, HOTP et Steam Guard dans un seul conteneur. Packagé à partir de l'image de conteneur officielle 2FAuth (AGPL-3.0) ; la base de données des comptes, les fichiers de stockage et une clé de chiffrement générée aléatoirement (.app_key — gardez-la privée et sauvegardez-la) sont stockés dans le dossier de données TOS. Au premier démarrage, ouvrez l'application et enregistrez votre compte utilisateur, puis désactivez l'inscription publique dans les paramètres si vous le souhaitez. La liaison est en HTTP en clair et les codes protègent vos autres comptes : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Le premier téléchargement est d'environ 43 Mo."
+
+[it-it]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth è un gestore di autenticazione a due fattori self-hosted per il tuo NAS TerraMaster: conserva i tuoi account 2FA e genera codici TOTP, HOTP e Steam Guard in un singolo container. Pacchettizzato dall'immagine container ufficiale 2FAuth (AGPL-3.0); database degli account, file di archiviazione e una chiave di cifratura generata casualmente (.app_key: mantienila privata e fanne un backup) sono salvati nella cartella dati TOS. Al primo avvio apri l'app e registra il tuo account utente, poi disattiva la registrazione pubblica nelle impostazioni se lo desideri. La connessione è HTTP in chiaro e i codici proteggono i tuoi altri account, quindi usalo solo in una LAN fidata e non esporlo mai a Internet. Il primo download è di circa 43 MB."
+
+[es-es]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth es un gestor de autenticación de dos factores autoalojado para tu NAS TerraMaster: guarda tus cuentas 2FA y genera códigos TOTP, HOTP y Steam Guard en un solo contenedor. Empaquetado desde la imagen de contenedor oficial de 2FAuth (AGPL-3.0); la base de datos de cuentas, los archivos de almacenamiento y una clave de cifrado generada aleatoriamente (.app_key: mantenla privada y haz una copia de seguridad) se guardan en la carpeta de datos de TOS. En el primer inicio, abre la app y registra tu cuenta de usuario, y luego desactiva el registro público en los ajustes si lo deseas. La conexión es HTTP sin cifrar y los códigos protegen tus otras cuentas, así que úsalo solo en una LAN de confianza y nunca lo expongas a Internet. La primera descarga es de unos 43 MB."
+
+[hu-hu]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "A 2FAuth egy saját üzemeltetésű kétfaktoros hitelesítéskezelő a TerraMaster NAS-on: egyetlen konténerben tárolja 2FA-fiókjait, és TOTP-, HOTP- és Steam Guard-kódokat generál. A hivatalos 2FAuth konténerképből csomagolva (AGPL-3.0); a fiókadatbázis, a tárolófájlok és egy véletlenszerűen generált titkosítási kulcs (.app_key — tartsa titokban és készítsen róla biztonsági másolatot) a TOS adatmappában tárolódnak. Az első indításkor nyissa meg az alkalmazást, regisztrálja felhasználói fiókját, majd szükség esetén tiltsa le a nyilvános regisztrációt a beállításokban. A kapcsolat titkosítatlan HTTP, és a kódok a többi fiókját védik, ezért csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 43 MB."
+
+[pl-pl]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth to samodzielnie hostowany menedżer uwierzytelniania dwuskładnikowego dla NAS TerraMaster: przechowuj konta 2FA i generuj kody TOTP, HOTP i Steam Guard w jednym kontenerze. Spakowano z oficjalnego obrazu kontenera 2FAuth (AGPL-3.0); baza kont, pliki magazynu i losowo wygenerowany klucz szyfrowania (.app_key — chroń go i wykonaj kopię zapasową) są zapisywane w folderze danych TOS. Przy pierwszym uruchomieniu otwórz aplikację i zarejestruj konto użytkownika, a następnie w razie potrzeby wyłącz publiczną rejestrację w ustawieniach. Połączenie to zwykły HTTP, a kody chronią Twoje inne konta, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Pierwsze pobranie to około 43 MB."
+
+[tr-tr]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth, TerraMaster NAS'ınız için kendi barındırdığınız bir iki faktörlü kimlik doğrulama yöneticisidir: 2FA hesaplarınızı tek bir kapsayıcıda saklayın ve TOTP, HOTP ve Steam Guard kodları üretin. Resmi 2FAuth kapsayıcı görüntüsünden paketlenmiştir (AGPL-3.0); hesap veritabanı, depolama dosyaları ve rastgele üretilen bir şifreleme anahtarı (.app_key — gizli tutun ve yedekleyin) TOS veri klasöründe saklanır. İlk başlatmada uygulamayı açıp kullanıcı hesabınızı kaydedin, ardından isterseniz ayarlardan herkese açık kaydı devre dışı bırakın. Bağlantı düz HTTP'dir ve kodlar diğer hesaplarınızı korur; bu yüzden yalnızca güvenilir bir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 43 MB'dir."
+
+[ru-ru]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth — это самостоятельно размещаемый менеджер двухфакторной аутентификации для вашего TerraMaster NAS: храните учётные записи 2FA и генерируйте коды TOTP, HOTP и Steam Guard в одном контейнере. Упаковано из официального образа контейнера 2FAuth (AGPL-3.0); база учётных записей, файлы хранилища и случайно сгенерированный ключ шифрования (.app_key — храните в секрете и сделайте резервную копию) сохраняются в папке данных TOS. При первом запуске откройте приложение и зарегистрируйте свою учётную запись, затем при желании отключите публичную регистрацию в настройках. Соединение — обычный HTTP, а коды защищают ваши другие учётные записи, поэтому используйте только в доверенной локальной сети и никогда не открывайте доступ из интернета. Первая загрузка — около 43 МБ."
+
+[pt-pt]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "O 2FAuth é um gestor de autenticação de dois fatores autoalojado para o seu NAS TerraMaster: guarde as suas contas 2FA e gere códigos TOTP, HOTP e Steam Guard num único contentor. Empacotado a partir da imagem de contentor oficial do 2FAuth (AGPL-3.0); a base de dados de contas, os ficheiros de armazenamento e uma chave de encriptação gerada aleatoriamente (.app_key — mantenha-a privada e faça uma cópia de segurança) são guardados na pasta de dados do TOS. No primeiro arranque, abra a aplicação e registe a sua conta de utilizador e, depois, desative o registo público nas definições, se quiser. A ligação é HTTP simples e os códigos protegem as suas outras contas, por isso use-o apenas numa LAN de confiança e nunca o exponha à internet. A primeira transferência é de cerca de 43 MB."
+
+[cs-cz]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth je samostatně hostovaný správce dvoufaktorového ověřování pro váš NAS TerraMaster: ukládejte účty 2FA a generujte kódy TOTP, HOTP a Steam Guard v jediném kontejneru. Zabaleno z oficiálního obrazu kontejneru 2FAuth (AGPL-3.0); databáze účtů, soubory úložiště a náhodně vygenerovaný šifrovací klíč (.app_key — udržujte jej v tajnosti a zálohujte) jsou uloženy ve složce dat TOS. Při prvním spuštění otevřete aplikaci a zaregistrujte svůj uživatelský účet, poté případně zakažte veřejnou registraci v nastavení. Připojení je prosté HTTP a kódy chrání vaše ostatní účty, proto jej používejte pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. První stažení má asi 43 MB."
+
+[da-dk]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth er en selvhostet manager til tofaktorgodkendelse til din TerraMaster NAS: Gem dine 2FA-konti og generer TOTP-, HOTP- og Steam Guard-koder i én container. Pakket fra det officielle 2FAuth-containerimage (AGPL-3.0); kontodatabasen, lagerfiler og en tilfældigt genereret krypteringsnøgle (.app_key — hold den privat og sikkerhedskopiér den) gemmes i TOS-datafolderen. Ved første start skal du åbne appen og registrere din brugerkonto og derefter deaktivere offentlig registrering i indstillingerne, hvis du ønsker det. Forbindelsen er almindelig HTTP, og koderne beskytter dine andre konti, så brug den kun på et betroet LAN, og udsæt den aldrig for internettet. Den første download er cirka 43 MB."
+
+[nl-nl]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth is een zelfgehoste manager voor tweefactorauthenticatie voor uw TerraMaster NAS: bewaar uw 2FA-accounts en genereer TOTP-, HOTP- en Steam Guard-codes in één container. Verpakt vanuit de officiële 2FAuth-containerimage (AGPL-3.0); de accountdatabase, opslagbestanden en een willekeurig gegenereerde versleutelingssleutel (.app_key — houd deze privé en maak een back-up) worden opgeslagen in de TOS-gegevensmap. Open bij de eerste start de app en registreer uw gebruikersaccount, en schakel daarna desgewenst openbare registratie uit in de instellingen. De verbinding is onversleuteld HTTP en de codes beschermen uw andere accounts, dus gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet. De eerste download is ongeveer 43 MB."
+
+[nb-no]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth er en selvhostet manager for tofaktorautentisering for TerraMaster NAS-en din: lagre 2FA-kontoene dine og generer TOTP-, HOTP- og Steam Guard-koder i én container. Pakket fra det offisielle 2FAuth-containerbildet (AGPL-3.0); kontodatabasen, lagringsfiler og en tilfeldig generert krypteringsnøkkel (.app_key — hold den privat og ta sikkerhetskopi) lagres i TOS-datamappen. Ved første oppstart åpner du appen og registrerer brukerkontoen din, og deaktiver deretter offentlig registrering i innstillingene om du ønsker det. Forbindelsen er vanlig HTTP, og kodene beskytter de andre kontoene dine, så bruk den bare på et pålitelig LAN og aldri eksponer den for internett. Den første nedlastingen er omtrent 43 MB."
+
+[sv-se]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth är en självhostad hanterare för tvåfaktorsautentisering för din TerraMaster NAS: lagra dina 2FA-konton och generera TOTP-, HOTP- och Steam Guard-koder i en enda container. Paketerad från den officiella 2FAuth-containeravbildningen (AGPL-3.0); kontodatabasen, lagringsfiler och en slumpmässigt genererad krypteringsnyckel (.app_key — håll den privat och säkerhetskopiera den) lagras i TOS-datamappen. Vid första starten öppnar du appen och registrerar ditt användarkonto och inaktiverar sedan offentlig registrering i inställningarna om du vill. Anslutningen är vanlig HTTP och koderna skyddar dina andra konton, så använd den bara på ett betrott LAN och exponera den aldrig mot internet. Den första nedladdningen är cirka 43 MB."
+
+[el-gr]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "Το 2FAuth είναι ένας αυτοφιλοξενούμενος διαχειριστής ελέγχου ταυτότητας δύο παραγόντων για το TerraMaster NAS σας: αποθηκεύστε τους λογαριασμούς 2FA και δημιουργήστε κωδικούς TOTP, HOTP και Steam Guard σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ 2FAuth (AGPL-3.0)· η βάση δεδομένων λογαριασμών, τα αρχεία αποθήκευσης και ένα κλειδί κρυπτογράφησης που δημιουργείται τυχαία (.app_key — κρατήστε το ιδιωτικό και δημιουργήστε αντίγραφο ασφαλείας) αποθηκεύονται στον φάκελο δεδομένων TOS. Στην πρώτη εκκίνηση ανοίξτε την εφαρμογή και καταχωρήστε τον λογαριασμό χρήστη σας και στη συνέχεια απενεργοποιήστε τη δημόσια εγγραφή στις ρυθμίσεις, αν θέλετε. Η σύνδεση είναι απλό HTTP και οι κωδικοί προστατεύουν τους άλλους λογαριασμούς σας, γι' αυτό χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέσετε ποτέ στο διαδίκτυο. Η πρώτη λήψη είναι περίπου 43 MB."
+
+[ro-ro]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth este un manager de autentificare cu doi factori auto-găzduit pentru NAS-ul TerraMaster: stocați conturile 2FA și generați coduri TOTP, HOTP și Steam Guard într-un singur container. Împachetat din imaginea oficială de container 2FAuth (AGPL-3.0); baza de date a conturilor, fișierele de stocare și o cheie de criptare generată aleatoriu (.app_key — păstrați-o privată și faceți o copie de siguranță) sunt stocate în folderul de date TOS. La prima pornire, deschideți aplicația și înregistrați-vă contul de utilizator, apoi dezactivați înregistrarea publică în setări, dacă doriți. Conexiunea este HTTP simplu, iar codurile vă protejează celelalte conturi, așa că folosiți-l doar într-o rețea LAN de încredere și nu-l expuneți niciodată la internet. Prima descărcare este de aproximativ 43 MB."
+
+[th-th]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth คือตัวจัดการการยืนยันตัวตนสองขั้นตอนแบบโฮสต์เองสำหรับ TerraMaster NAS ของคุณ: เก็บรักษาบัญชี 2FA และสร้างรหัส TOTP, HOTP และ Steam Guard ในคอนเทนเนอร์เดียว แพ็กเกจจากอิมเมจคอนเทนเนอร์ 2FAuth อย่างเป็นทางการ (AGPL-3.0); ฐานข้อมูลบัญชี ไฟล์จัดเก็บ และคีย์เข้ารหัสที่สร้างแบบสุ่ม (.app_key — เก็บเป็นส่วนตัวและสำรองไว้) จะถูกเก็บในโฟลเดอร์ข้อมูล TOS เมื่อเริ่มครั้งแรก ให้เปิดแอปและลงทะเบียนบัญชีผู้ใช้ของคุณ จากนั้นปิดการลงทะเบียนสาธารณะในการตั้งค่าหากต้องการ การเชื่อมต่อเป็น HTTP แบบธรรมดาและรหัสเหล่านี้ปกป้องบัญชีอื่นของคุณ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดสู่อินเทอร์เน็ต การดาวน์โหลดครั้งแรกประมาณ 43 MB"
+
+[vi-vn]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth là trình quản lý xác thực hai yếu tố tự lưu trữ cho NAS TerraMaster của bạn: lưu trữ các tài khoản 2FA và tạo mã TOTP, HOTP và Steam Guard trong một vùng chứa duy nhất. Được đóng gói từ hình ảnh vùng chứa 2FAuth chính thức (AGPL-3.0); cơ sở dữ liệu tài khoản, tệp lưu trữ và khóa mã hóa được tạo ngẫu nhiên (.app_key — hãy giữ riêng tư và sao lưu) được lưu trong thư mục dữ liệu TOS. Khi khởi động lần đầu, hãy mở ứng dụng và đăng ký tài khoản người dùng của bạn, sau đó tắt đăng ký công khai trong cài đặt nếu muốn. Kết nối là HTTP thuần và các mã bảo vệ các tài khoản khác của bạn, vì vậy chỉ sử dụng trong LAN đáng tin cậy và không bao giờ đưa ra internet. Lần tải xuống đầu tiên khoảng 43 MB."
+
+[id-id]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth adalah pengelola autentikasi dua faktor yang dihosting sendiri untuk NAS TerraMaster Anda: simpan akun 2FA Anda dan hasilkan kode TOTP, HOTP, dan Steam Guard dalam satu kontainer. Dikemas dari image kontainer resmi 2FAuth (AGPL-3.0); database akun, berkas penyimpanan, dan kunci enkripsi yang dibuat secara acak (.app_key — jaga kerahasiaannya dan cadangkan) disimpan di folder data TOS. Pada awal pertama, buka aplikasi dan daftarkan akun pengguna Anda, lalu nonaktifkan pendaftaran publik di pengaturan jika Anda mau. Koneksinya adalah HTTP biasa dan kode-kode tersebut melindungi akun Anda yang lain, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 43 MB."
+
+[ar-sa]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth هو مدير مصادقة ثنائية مستضاف ذاتيًا لجهاز TerraMaster NAS الخاص بك: خزّن حسابات 2FA وأنشئ رموز TOTP وHOTP وSteam Guard في حاوية واحدة. مُعبأ من صورة حاوية 2FAuth الرسمية (AGPL-3.0)؛ تُخزَّن قاعدة بيانات الحسابات وملفات التخزين ومفتاح تشفير مُنشأ عشوائيًا (.app_key — حافظ على خصوصيته وانسخه احتياطيًا) في مجلد بيانات TOS. عند أول تشغيل، افتح التطبيق وسجّل حساب المستخدم الخاص بك، ثم عطّل التسجيل العام في الإعدادات إذا رغبت. الاتصال HTTP عادي والرموز تحمي حساباتك الأخرى، لذا استخدمه فقط على شبكة محلية موثوقة ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 43 ميغابايت."
+
+[he-il]
+name = "2FAuth"
+auth = "__PUBLISHER__"
+descript = "2FAuth הוא מנהל אימות דו-שלבי באירוח עצמי עבור ה-TerraMaster NAS שלך: אחסן את חשבונות ה-2FA וצור קודי TOTP, HOTP ו-Steam Guard בקונטיינר אחד. ארוז מתמונת הקונטיינר הרשמית של 2FAuth (AGPL-3.0); מסד נתוני החשבונות, קבצי האחסון ומפתח הצפנה שנוצר באקראי (.app_key — שמור אותו פרטי וגבה אותו) מאוחסנים בתיקיית הנתונים של TOS. בהפעלה הראשונה פתח את האפליקציה ורשום את חשבון המשתמש שלך, ולאחר מכן השבת את הרישום הציבורי בהגדרות אם תרצה. החיבור הוא HTTP רגיל והקודים מגנים על החשבונות האחרים שלך, לכן השתמש בו רק ברשת LAN מהימנה ולעולם אל תחשוף אותו לאינטרנט. ההורדה הראשונה היא כ-43 MB."

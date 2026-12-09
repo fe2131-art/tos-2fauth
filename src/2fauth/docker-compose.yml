@@ -1,0 +1,73 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official 2FAuth image (2fauth/2fauth on Docker
+    # Hub, the project's own image), version-pinned
+    # to the 9.1.0 release for both amd64 and arm64
+    # (verified from the registry manifest list),
+    # not latest.
+    image: 2fauth/2fauth:9.1.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /2fauth holds the SQLite account database,
+      # the storage folder (Passport keys, logs,
+      # uploaded icons) and the generated encryption
+      # key file (.app_key, see the entrypoint
+      # below). Mounting the TOS data folder keeps
+      # the accounts across restarts and upgrades.
+      # An empty data folder is safe: the image
+      # entrypoint creates the database, runs the
+      # migrations and installs Passport keys on
+      # first start (verified live), then the web UI
+      # lets you register your user account.
+      - /Volume1/DockerAppData/__APP_ID__/data:/2fauth
+    # Web UI / API port only (8000 inside the
+    # container): the login page, the account UI and
+    # the API are all served from this one port.
+    ports:
+      - "18159:8000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - APP_TIMEZONE=${TZ:-Asia/Shanghai}
+      # Built-in email/password authentication (the
+      # upstream Docker example sets this explicitly).
+      - AUTHENTICATION_GUARD=web-guard
+    # 2FAuth needs an APP_KEY (exactly 32 chars) to
+    # encrypt sensitive database fields and sessions,
+    # and shipping a fixed one would ship a known
+    # key, so this entrypoint wrapper replaces it:
+    # on first start it generates a random key,
+    # saves it as .app_key in the TOS data folder
+    # (mode 600) and exports it as APP_KEY; on later
+    # starts it reuses that file. No credential is
+    # packaged. Keep .app_key private and backed up:
+    # without it, encrypted data cannot be read.
+    # Then it execs the image's own entrypoint.
+    entrypoint: ["sh", "-c", "if [ ! -s /2fauth/.app_key ]; then head -c 16 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /2fauth/.app_key && chmod 600 /2fauth/.app_key; fi; APP_KEY=$(cat /2fauth/.app_key) exec /usr/local/bin/entrypoint.sh"]
+    # The connection is plain HTTP and the codes
+    # protect your other accounts, so use it only on
+    # a trusted LAN and never expose it to the
+    # internet (see the .lang, disclosed in all 26
+    # languages).
+    healthcheck:
+      # The image ships no healthcheck of its own, so
+      # the compose adds one: / answers 200 once
+      # nginx and PHP-FPM are up. The image is
+      # Alpine-based and ships busybox wget (verified
+      # live). Proxy variables are unset first so the
+      # probe always goes directly to loopback even
+      # if the host environment defines a proxy.
+      # Verified live: exit 0 against the running
+      # server, exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:8000/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18159
+    protocol: http
